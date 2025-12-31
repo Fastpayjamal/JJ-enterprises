@@ -1,0 +1,167 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f8ff;
+    color: #1f2933;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #0b5ed7, #084298);
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    opacity: 0.95;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ffd500;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li {
+    margin: 12px 22px;
+}
+
+.navbar ul li a {
+    color: #003566;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #003566;
+}
+
+.section p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+/* SERVICES */
+.services {
+    background: #e7f1ff;
+    border-radius: 14px;
+}
+
+.services ul {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.services ul li {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact {
+    background: #fff8db;
+    border-radius: 14px;
+}
+
+.email {
+    color: #0b5ed7;
+    font-weight: 500;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.btn.call {
+    background: #ffd500;
+    color: #003566;
+}
+
+.btn.email {
+    background: #0b5ed7;
+    color: #fff;
+}
+
+.btn.call:hover {
+    background: #ffbf00;
+}
+
+.btn.email:hover {
+    background: #084298;
+}
+
+/* FOOTER */
+.footer {
+    background: #003566;
+    color: #fff;
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+    }
+
+    .navbar ul li {
+        margin: 8px 0;
+    }
+}
